@@ -41,3 +41,4 @@ print(m, n, o, p, q, r)
 e=f=g = 67
 print(e,f,g,"chudse re")
 
+
